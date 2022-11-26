@@ -6,4 +6,3 @@ Also, the starting point of this repository is [adnovum/gocd-build-github-pull-r
 1. [JNokikana/gocd-build-bitbucket-pull-requests](https://github.com/JNokikana/gocd-build-bitbucket-pull-requests)
 1. [LuizHAssuncao/gocd-build-pull-requests](https://github.com/LuizHAssuncao/gocd-build-pull-requests)
 1. [myhelix/gocd-build-github-pull-requests](https://github.com/myhelix/gocd-build-github-pull-requests)
-1. [QuanTemplate/gocd-build-github-pull-requests](https://github.com/QuanTemplate/gocd-build-github-pull-requests)
